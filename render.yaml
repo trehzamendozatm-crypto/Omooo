@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: biozone
+    runtime: node
+    plan: free
+    buildCommand: echo ok
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: BOT_USERNAME
+        value: biozonetm_bot
+      # Pour garder les données : disque Render (offre payante) monté sur /var/data
+      # puis ajoutez DATA_DIR=/var/data

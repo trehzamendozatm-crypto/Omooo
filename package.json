@@ -1,0 +1,8 @@
+{
+  "name": "biozone",
+  "version": "1.0.0",
+  "description": "Biozone : pages de liens, stories, live et boutique publiés depuis Telegram",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
